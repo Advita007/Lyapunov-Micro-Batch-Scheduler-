@@ -1,6 +1,6 @@
 # Task 1: Honest GPU Timing & Multi-GPU Pipeline Basics
 
-## Step 2 Timing Comparison
+## Timing Comparison
 
 * **Wrong (`time.time()` without synchronize):** `9.3226 ms`
 * **With `torch.cuda.synchronize()`:** `27.7188 ms`
@@ -8,7 +8,7 @@
 
 ---
 
-## Step 10 Top 5 Profiler Operations
+## Top 5 Profiler Operations
 
 ```text
 -------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------
